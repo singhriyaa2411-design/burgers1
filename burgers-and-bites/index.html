@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Burgers &amp; Bites</title>
+<meta name="description" content="Gourmet, freshly handcrafted burgers, loaded fries and cold coffee in Raipur, Chhattisgarh.">
+<meta name="theme-color" content="#111111">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Burgers &amp; Bites">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Burgers &amp; Bites | Gourmet burgers in Raipur">
+<meta property="og:description" content="Freshly crafted gourmet burgers, crispy fries and chilled drinks in Raipur, Chhattisgarh.">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="assets/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Shared gradients used by every illustrated food visual -->
+
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a href="#home" class="brand" aria-label="Burgers &amp; Bites, home">
+      <img src="assets/badge.png" alt="" width="52" height="52">
+      <span class="brand__name">Burgers <i>&amp;</i> Bites</span>
+    </a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#offers">Offers</a>
+      <a href="#recommend">Meal finder</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <button class="cartbtn" id="searchOpen" aria-label="Search the menu"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="cartbtn nav__wish" id="wishOpen" aria-label="Open wishlist"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><span class="cartbtn__n" id="wishCount" hidden>0</span></button>
+      <button class="cartbtn" id="accountOpen" aria-label="Log in or open your account"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></button>
+      <button class="cartbtn" id="cartOpen" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cartbtn__n" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. HERO -->
+<section class="hero" id="home">
+  <div class="hero__media" aria-hidden="true">
+    <video id="heroVideo" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" poster="assets/hero-poster.jpg"></video>
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__grain" aria-hidden="true"></div>
+
+  <div class="wrap hero__body">
+    <h1 class="hero__title" aria-label="Not just a burger. An experience.">
+      <span class="ln"><span>NOT JUST <wbr>A BURGER.</span></span>
+      <span class="ln ln--o"><span>AN EXPERIENCE.</span></span>
+    </h1>
+    <p class="hero__sub">Freshly crafted gourmet burgers, crispy fries and chilled drinks. Every bite deserves a moment.</p>
+    <div class="hero__cta">
+      <a href="#menu" class="btn btn--solid">ORDER NOW</a>
+      <a href="#menu" class="btn btn--ghost">EXPLORE MENU</a>
+    </div>
+  </div>
+  <a href="#bestsellers" class="scrollcue" aria-label="Scroll to best sellers"><span></span></a>
+</section>
+
+<!-- Ticker -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Smashed to order</span><i></i><span>Buns baked fresh daily</span><i></i><span>Sauces made in house</span><i></i><span>Veg and non-veg</span><i></i><span>Raipur, Chhattisgarh</span><i></i>
+    <span>Smashed to order</span><i></i><span>Buns baked fresh daily</span><i></i><span>Sauces made in house</span><i></i><span>Veg and non-veg</span><i></i><span>Raipur, Chhattisgarh</span><i></i>
+  </div>
+</div>
+
+<!-- 2. BEST SELLERS -->
+<section class="sec" id="bestsellers">
+  <div class="wrap">
+    <header class="sechead">
+      <h2 class="mask"><span>The ones everybody<br>comes back for</span></h2>
+      <p>Five burgers that sell out first. Tap a card to add it, and watch the stack come apart when you hover.</p>
+    </header>
+    <div class="bs" id="bsGrid"></div>
+  </div>
+</section>
+
+<!-- 3. INTERACTIVE MENU -->
+<section class="sec sec--char" id="menu">
+  <div class="wrap">
+    <header class="sechead">
+      <h2 class="mask"><span>Pick your poison.<br>We'll stack it.</span></h2>
+      <p>The full board, from burgers to sips. Hover or tap any item to preview it.</p>
+    </header>
+
+    <div class="menu">
+      <div class="menu__tabs" role="tablist" aria-label="Menu categories" id="menuTabs"></div>
+      <label class="vegtoggle"><input type="checkbox" id="vegOnly"><span class="vegtoggle__box"></span><span>Veg only</span></label>
+      <ul class="menu__list" id="menuList" aria-live="polite"></ul>
+      <aside class="menu__view" aria-hidden="true">
+        <div class="menu__glow"></div>
+        <div class="menu__art" id="menuArt"></div>
+        <p class="menu__cap" id="menuCap"></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 4. FRIES + COLD COFFEE -->
+<section class="sec sec--cream" id="sides">
+  <div class="wrap">
+    <header class="sechead sechead--dark">
+      <h2 class="mask"><span>Fries that crunch.<br>Coffee that chills.</span></h2>
+      <p>Every burger needs a sidekick. Choose a flavour and see it in the cup.</p>
+    </header>
+    <div class="duo">
+      <article class="pick" id="pickFries">
+        <div class="pick__art" id="friesArt"></div>
+        <div class="pick__body">
+          <h3>French fries</h3>
+          <p class="pick__desc" id="friesDesc"></p>
+          <div class="chips" id="friesChips" role="radiogroup" aria-label="Fries flavour"></div>
+          <div class="pick__foot"><strong id="friesPrice"></strong><button class="btn btn--solid btn--sm" id="friesAdd">Add to cart</button></div>
+        </div>
+      </article>
+      <article class="pick" id="pickCoffee">
+        <div class="pick__art" id="coffeeArt"></div>
+        <div class="pick__body">
+          <h3>Cold coffee</h3>
+          <p class="pick__desc" id="coffeeDesc"></p>
+          <div class="chips" id="coffeeChips" role="radiogroup" aria-label="Cold coffee flavour"></div>
+          <div class="pick__foot"><strong id="coffeePrice"></strong><button class="btn btn--solid btn--sm" id="coffeeAdd">Add to cart</button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. SOFT DRINKS -->
+<section class="sec" id="drinks">
+  <div class="wrap">
+    <header class="sechead">
+      <h2 class="mask"><span>Something fizzy<br>on the side</span></h2>
+      <p>Ice-cold sodas and coolers, poured over a full glass of ice.</p>
+    </header>
+    <div class="drinks" id="drinkRow"></div>
+  </div>
+</section>
+
+<!-- 6. COMBOS -->
+<section class="sec sec--char" id="combos">
+  <div class="wrap">
+    <header class="sechead">
+      <h2 class="mask"><span>Signature meal combos</span></h2>
+      <p>Burger, fries and a drink, already worked out. Every combo saves you money against ordering separately.</p>
+    </header>
+    <div class="vcombo" id="vcombo"></div>
+    <div class="combos" id="comboRow"></div>
+  </div>
+</section>
+
+<!-- AI MEAL FINDER -->
+<section class="sec" id="recommend">
+  <div class="wrap">
+    <header class="sechead">
+      <h2 class="mask"><span>Not sure what<br>to order?</span></h2>
+      <p>Tell us your taste and budget. Our AI meal finder scores every burger, side and drink on the menu and builds the best-value meal for you.</p>
+    </header>
+    <div class="finder">
+      <form class="finder__form" id="finderForm" novalidate>
+        <fieldset><legend>Diet</legend>
+          <div class="seg" role="radiogroup" aria-label="Diet">
+            <label><input type="radio" name="diet" value="any" checked><span>Anything</span></label>
+            <label><input type="radio" name="diet" value="veg"><span>Veg only</span></label>
+            <label><input type="radio" name="diet" value="nonveg"><span>Non-veg</span></label>
+          </div></fieldset>
+        <fieldset><legend>Spice level</legend>
+          <div class="seg" role="radiogroup" aria-label="Spice level">
+            <label><input type="radio" name="spice" value="mild"><span>Mild</span></label>
+            <label><input type="radio" name="spice" value="medium" checked><span>Medium</span></label>
+            <label><input type="radio" name="spice" value="hot"><span>Hot</span></label>
+          </div></fieldset>
+        <fieldset><legend>Drink</legend>
+          <div class="seg" role="radiogroup" aria-label="Drink">
+            <label><input type="radio" name="drink" value="coffee" checked><span>Cold coffee</span></label>
+            <label><input type="radio" name="drink" value="soda"><span>Soda or iced tea</span></label>
+            <label><input type="radio" name="drink" value="none"><span>No drink</span></label>
+          </div></fieldset>
+        <div class="finder__row">
+          <label class="fld"><span>Budget per person (₹)</span><input type="number" name="budget" id="finderBudget" min="100" max="2000" step="10" value="400" inputmode="numeric" required></label>
+          <label class="fld"><span>People</span><input type="number" name="people" min="1" max="6" value="1" inputmode="numeric" required></label>
+        </div>
+        <p class="fld__err" id="finderErr" role="alert" hidden></p>
+        <button class="btn btn--solid" type="submit">Find my meal</button>
+      </form>
+      <div class="finder__out" id="finderOut" aria-live="polite"><p class="finder__hint">Your recommendations will appear here.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. ABOUT -->
+<section class="sec about" id="about">
+  <div class="wrap about__grid">
+    <div class="about__visual">
+      <div class="about__photo"><img src="assets/about-exploded.jpg" alt="A burger with every layer floating apart: multigrain bun, basil, roasted peppers, mushrooms, melted cheddar and tomato" loading="lazy" width="620" height="720"></div>
+      <img class="about__badge" src="assets/badge.png" alt="Burgers &amp; Bites badge, gourmet and fresh, handcrafted daily" loading="lazy" width="200" height="200">
+    </div>
+    <div class="about__copy">
+      <h2 class="mask"><span>Born in Raipur.<br>Built layer by layer.</span></h2>
+      <p class="lead">Burgers &amp; Bites started with one belief: a burger should be worth the wait, and worth the mess.</p>
+      <p>We bake our buns fresh each morning, smash our patties to order on a screaming-hot griddle, and make every sauce in our own kitchen. Nothing is frozen into submission, and nothing is hidden behind a gimmick.</p>
+      <p>The menu leans Raipur: generous veg options, a proper tikka and peri peri kick, and portions that make sense when you've brought friends.</p>
+      <ul class="pillars">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-4 3-6 6-10Z"/></svg><div><h3>Smashed to order</h3><p>Hot griddle, crisp edges, juicy centre.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-14 14-14 0 9-6 14-14 14Z"/><path d="M5 19 13 11"/></svg><div><h3>Fresh, every day</h3><p>Buns baked and veg chopped each morning.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v4l2 3v10a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V10l2-3V3Z"/><path d="M6 13h12"/></svg><div><h3>Sauces from scratch</h3><p>Smoky, tangy and fiery, all made in house.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 8. OFFERS -->
+<section class="offers" id="offers">
+  <div class="wrap">
+    <header class="sechead sechead--dark">
+      <h2 class="mask"><span>Special offers</span></h2>
+      <p>Tap a code to copy it, then use it at checkout.</p>
+    </header>
+    <div class="deals" id="dealRow"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec sec--char" id="reviews">
+  <div class="wrap">
+    <header class="sechead">
+      <h2 class="mask"><span>What guests say</span></h2>
+      <p>Honest ratings from people who ordered. Add yours after you try us.</p>
+    </header>
+    <div class="reviews">
+      <div class="reviews__sum" id="revSum"></div>
+      <div class="reviews__list" id="revList" aria-live="polite"></div>
+      <form class="reviews__form" id="revForm" novalidate>
+        <h3>Write a review</h3>
+        <div class="stars" id="starInput" role="radiogroup" aria-label="Your rating"></div>
+        <label class="fld"><span>Your name</span><input name="name" maxlength="40" autocomplete="name" required></label>
+        <label class="fld"><span>Your review</span><textarea name="text" rows="3" maxlength="400" required placeholder="What did you order? How was it?"></textarea></label>
+        <p class="fld__err" id="revErr" role="alert" hidden></p>
+        <button class="btn btn--solid btn--sm" type="submit">Submit review</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 10. CONTACT / FIND US -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <header class="sechead">
+      <h2 class="mask"><span>Come hungry.<br>Find us in Raipur.</span></h2>
+      <p>Visit, call or send us a message. <span class="ph-note" data-ph>Details marked "Placeholder" are samples until the real ones are added.</span></p>
+    </header>
+    <div class="contact">
+      <div class="contact__info">
+        <div class="info"><h3>Address</h3><address id="infoAddr"></address></div>
+        <div class="info"><h3>Opening hours</h3><p id="infoHours"></p><span class="open" id="openNow"></span></div>
+        <div class="info"><h3>Phone</h3><p id="infoPhone"></p></div>
+        <div class="info"><h3>Email</h3><p id="infoEmail"></p></div>
+        <div class="info"><h3>Follow us</h3><p class="social" id="infoSocial"></p></div>
+        <div class="contact__btns"><a class="btn btn--solid btn--sm" id="waBtn" href="#contactForm">WhatsApp us</a><a class="btn btn--ghost btn--sm" id="dirBtn" target="_blank" rel="noopener" href="#">Open in Google Maps</a></div>
+      </div>
+      <div class="contact__map" id="mapBox"><div class="map__ph"><b>Raipur, Chhattisgarh</b><p>Map loads when you tap the button. It uses Google Maps.</p><button class="btn btn--ghost btn--sm" id="mapLoad">Show map</button></div></div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <h3>Send us a message</h3>
+        <label class="fld"><span>Name</span><input name="name" maxlength="60" autocomplete="name" required></label>
+        <label class="fld"><span>Email</span><input name="email" type="email" maxlength="100" autocomplete="email" required></label>
+        <label class="fld"><span>Phone (optional)</span><input name="phone" type="tel" inputmode="numeric" maxlength="14" autocomplete="tel"></label>
+        <label class="fld"><span>Message</span><textarea name="message" rows="4" maxlength="600" required></textarea></label>
+        <p class="fld__err" id="contactErr" role="alert" hidden></p>
+        <button class="btn btn--solid" type="submit" id="contactSend">Send message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 11. FOOTER -->
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img src="assets/badge.png" alt="Burgers &amp; Bites" width="150" height="150" loading="lazy">
+      <p>Gourmet &amp; fresh, handcrafted daily in Raipur, Chhattisgarh.</p>
+      <p class="foot__social" id="footSocial"></p>
+    </div>
+    <nav aria-label="Explore"><h4>Explore</h4>
+      <a href="#bestsellers">Best sellers</a><a href="#menu">Menu</a><a href="#combos">Combos</a><a href="#recommend">Meal finder</a><a href="#about">About us</a><a href="#offers">Offers</a><a href="#reviews">Reviews</a></nav>
+    <nav aria-label="Account"><h4>Your account</h4>
+      <a href="#" data-open="account">Login or register</a><a href="#" data-open="orders">Order history</a><a href="#" data-open="track">Track an order</a><a href="#" data-open="wishlist">Wishlist</a><a href="#contact">Contact us</a></nav>
+    <div class="foot__contact"><h4>Visit us</h4>
+      <address id="footAddr"></address><p id="footHours"></p><p id="footPhone"></p><p id="footEmail"></p></div>
+    <form class="foot__news" id="newsForm" novalidate>
+      <h4>Newsletter</h4><p>New burgers and offers, no spam.</p>
+      <div class="news__row"><input type="email" name="email" placeholder="Your email" aria-label="Email for newsletter" autocomplete="email" required><button class="btn btn--solid btn--sm" type="submit">Subscribe</button></div>
+      <p class="fld__err" id="newsErr" role="status" hidden></p>
+    </form>
+  </div>
+  <div class="wrap foot__bar">
+    <span>© 2026 Burgers &amp; Bites. All rights reserved.</span>
+    <span class="foot__legal"><a href="#" data-open="privacy">Privacy Policy</a><a href="#" data-open="terms">Terms &amp; Conditions</a><a href="#" data-open="refund">Refund Policy</a><a href="#" data-open="admin">Admin</a><button type="button" class="motionbtn" id="motionBtn" aria-pressed="false"></button></span>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Your cart" aria-hidden="true">
+  <header class="drawer__head"><h2>Your order</h2><button class="round" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+  <ul class="drawer__list" id="cartList"></ul>
+  <div class="drawer__empty" id="cartEmpty"><p>Your cart is empty.</p><a href="#menu" class="btn btn--ghost btn--sm" id="cartBrowse">Browse the menu</a></div>
+  <footer class="drawer__foot" id="cartFoot">
+    <form class="coupon" id="couponForm" novalidate><input id="couponIn" placeholder="Coupon code" aria-label="Coupon code" autocapitalize="characters" autocomplete="off" maxlength="20"><button class="btn btn--ghost btn--sm" type="submit">Apply</button></form>
+    <p class="coupon__msg" id="couponMsg" role="status" hidden></p>
+    <dl class="bill" id="cartBill"></dl>
+    <div class="sum"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <small>Delivery fee, if any, is added at checkout.</small>
+    <button class="btn btn--solid" id="checkout">Checkout</button>
+  </footer>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/app.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
